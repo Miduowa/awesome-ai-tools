@@ -41,6 +41,7 @@ AI 实用工具合集，复制就能用｜@Miduowa 亲测整理
 - [TinyPNG](https://tinypng.com/compress) — 图片压缩，一次 20 张
 - [iLovePDF](https://www.ilovepdf.com/) — PDF 合并拆分压缩转换
 - [MarkItDown](https://github.com/microsoft/markitdown) — PDF/Word/Excel/PPT 转 Markdown
+- [Seb AI](https://sebaioffical.lovable.app) — 免费 AI 聊天助手，无需注册，含免费 S1 Mini/S1/S1 Pro/S2/Coder/S3 模型与 API
 
 ## 学习
 
